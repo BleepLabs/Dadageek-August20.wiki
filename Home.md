@@ -1,6 +1,6 @@
 ### Making Synths with Arduino
 Fridays 6-9 pm CST starting August 7th 2020
-Instructed by John-Michael Reed jmreed@gmail.com 5126590042 bleeplabs.com
+Instructed by John-Michael Reed drbleep@bleeplabs.com
 
 All class info, code & instructions will be posted in this github repository.
 
