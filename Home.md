@@ -2,7 +2,8 @@
 Fridays 6-9 pm CST starting August 7th 2020
 Instructed by John-Michael Reed drbleep@bleeplabs.com
 
-All class info, code & instructions will be posted in this github repository.
+All class info, code & instructions will be posted in this github repository. 
+Zoom recordings will be sent to you via email 
 
 Over the course of this class we’ll learn how to code in the Arduino environment with the goal of creating our own sound making device. The focus will be on getting a person who is totally new to code and DIY hardware up and running fast. 
 All circuits can be built on a breadboard so no soldering is necessary. 
