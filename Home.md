@@ -1,3 +1,10 @@
+### Using github
+All class info, code & instructions will be posted in this github repository.   
+The wiki that you are looking at right now will be for most of the notes.  
+The code examples for the class can be accessed by clicking `<> code` in the top left. 
+To download the code for the day click the greed code button on the right. It will download a zip everything but is the easiest way to do it. 
+
+
 ### Making Synths with Arduino
 Fridays 6-9 pm CST starting August 7th 2020
 Instructed by John-Michael Reed drbleep@bleeplabs.com
