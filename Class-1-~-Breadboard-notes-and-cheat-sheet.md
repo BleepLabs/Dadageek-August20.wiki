@@ -1,3 +1,11 @@
+## [Class 1 notes pdf](https://github.com/BleepLabs/Dadageek-August20/raw/master/images/Class%201%20notes%20-%20First%20circuits%20and%20code.pdf)  
+Using the breadboard and uploading code
+
+  
+  
+
+## Class 1 "Cheat Sheet":
+
 ### The [Arduino language reference](https://www.arduino.cc/reference/en)  
 Documentation on all of the functions, variables, and structural elements of the language. 
 
