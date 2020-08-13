@@ -3,8 +3,8 @@
 ![Image of Teensy on Breadboard](https://github.com/BleepLabs/Dadageek-August20/blob/master/images/teensy-on-breadboard-for-start-guide.png?raw=true) 
 
 1. Download and install the[ Arduino IDE](https://www.arduino.cc/en/Main/Software) (not the web editor) and[ teensyduino](https://www.pjrc.com/teensy/td_download.html). 
-Don’t use the win 10 app store version, just download the installer. 
-for OSX use the "installer" if you can. If you get the "software" that's fine but we have had a few issues with it.
+Don’t use the win 10 app store version, just download the installer.  
+For OSX use the "installer" if you can. If you get the "software" that's fine but we have had a few issues with it.
 1. Install the Arduino IDE first, then Teensyduino.
 1. Download this zip file of all the code we'll be using in the first class and unzip it somewhere convenient. 
 1. Open up Arduino. Go to Files > examples > 01.basics > Blink
