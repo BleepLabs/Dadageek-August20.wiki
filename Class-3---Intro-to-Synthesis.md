@@ -8,6 +8,7 @@ You can use your computer keyboard to play the on screen piano keys but it will 
 Here’s what’s going on inside of it:  
   ![](https://raw.githubusercontent.com/BleepLabs/Dadageek-August20/master/images/browser-synth-module-layout.png)
 
+This is basically the same configuration you'll see in every keyboard based synthesizer.  
 
 The oscillators create the sound. They are always going no matter what the other modules are doing. 
 The sound passes through the filter then into the amp.  
