@@ -1,5 +1,6 @@
 The [audio adapter board](https://www.pjrc.com/store/teensy3_audio.html) has the ability to input and output stereo audio at a 44.1kHz sample rate and 16 bits of resolution, aka “CD quality’ sound. The board contains an audio codec chip that is able to input and output analog signals much faster than the Teensy could on its own. Even devices as fast as phones rely on other specialized chips like this to specific tasks much more quickly than the main processor could do on its own.  
   
+### Installing  
 To install the audio adapter, first remove the USB cable from the Teensy.  
 Make sure the audio board is installed with the 1/8' jack on the same side as the USB jack and that all the pins are lined up. If it is hanging over one side or if it’s backwards you can damage the chips on the audio board.  
 
@@ -17,7 +18,9 @@ We won’t need the audio output jack we’ve been using on the board today but 
 [Class 3 breadboard layout PDF](https://github.com/BleepLabs/Dadageek-August20/blob/master/Class_3/Class%203%20breadboard%20setup.pdf)  
   
 ![](https://raw.githubusercontent.com/BleepLabs/Dadageek-August20/master/images/Class-3-breadboard-setup.png)  
+    
   
+### Design Tool   
 To use the audio board we’ll need the Teensy audio library, which was installed with teensyduino, and the associated [design tool website](https://www.pjrc.com/teensy/gui/).  
   
 Two things are always needed when making a new design for the adapter board. 
@@ -59,8 +62,9 @@ Press the red export button at the top and copy the pre selected text. It will l
 `AudioConnection          patchCord4(mixer1, 0, i2s1, 1);`  
 `AudioControlSGTL5000     sgtl5000_1;     //xy=484,355`  
 `// GUItool: end automatically generated code`  
-
-
+  
+  
+### Code  
 For the next step refer to Class 3 - audio_library_base.ino
 
 
