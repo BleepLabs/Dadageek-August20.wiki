@@ -65,6 +65,6 @@ Press the red export button at the top and copy the pre selected text. It will l
   
   
 ### Code  
-For the next step refer to Class 3 - audio_library_base.ino
+For the next step refer to [Class 3 - audio_library_base.ino](https://github.com/BleepLabs/Dadageek-August20/tree/master/Class_3/Class_3_-_Audio_library_base)
 
 
