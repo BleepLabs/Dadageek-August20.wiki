@@ -8,7 +8,7 @@ To use it with the Teensy, hook one side of the photocell to the positive power 
 # Touch sensors
 The teensy has touch sensors on some pins. 
 In the code just use touchRead(pin) like you would for an analog read but you'll need to smooth out the readings. Check out my example [here](https://github.com/BleepLabs/Dadageek-August20/blob/master/Class_4/Class_4_-_smooth_expo_and_follow_examples/Class_4_-_smooth_expo_and_follow_examples.ino).   
-You'll also need to make the surface area of the pin larger. You can use a small piece of wire looped around as seen here. I've just taped it to a piece of plastic. Special [conductive tape](https://www.adafruit.com/?q=conductive%20tape) or just [aluminum duct tape](https://www.lowes.com/pd/3M-1-88-in-W-x-150-ft-L-HVAC-Tape/4009603) attached to a wire then the pin work very well.   
+You'll also need to make the surface area of the pin larger. You can use a small piece of wire looped around as seen here. I've just taped it to a piece of plastic. Special [conductive tape](https://www.adafruit.com/?q=conductive%20tape) or just [aluminum duct tape](https://www.lowes.com/pd/3M-1-88-in-W-x-150-ft-L-HVAC-Tape/4009603) attached to a wire then the pin work very well. So does fruit!
   
 ![](https://github.com/BleepLabs/Dadageek-August20/blob/master/images/touch-wire.png?raw=true)  
   
