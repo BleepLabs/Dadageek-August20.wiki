@@ -6,7 +6,7 @@ The line and microphone inputs are AC coupled, meaning a constant level will not
    
 The mic input is mono accepts all types of standard elements as it already supplies any power them might need. Piezo, dynamic, ecrete, or even a small speaker work fine.   
   
-[Here's the pdf](https://github.com/BleepLabs/Dadageek-August20/blob/master/Class_5/Class%205%20breadboard%20setup.pdf) for the breadboard setup.    
+# [Here's the pdf](https://github.com/BleepLabs/Dadageek-August20/blob/master/Class_5/Class%205%20breadboard%20setup.pdf) for the breadboard setup.    
   
 ![](https://raw.githubusercontent.com/BleepLabs/Dadageek-August20/master/images/Audio-input-anotated.png)    
     
