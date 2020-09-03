@@ -7,6 +7,8 @@ The mic input is mono accepts all types of standard elements as it already suppl
    
 The line and microphone inputs are AC coupled, meaning a constant level will not be transmitted. This means you can't send CV into it like you could into an analogRead pin.      
     
+There's also a line output on the top header. This will put out the same audio as what you've been hearing on your headphones. You can control the volumes of the line and headphone out separately.  
+  
 [Here's the pdf](https://github.com/BleepLabs/Dadageek-August20/blob/master/Class_5/Class%205%20breadboard%20setup.pdf) for the breadboard setup.    
   
 ![](https://raw.githubusercontent.com/BleepLabs/Dadageek-August20/master/images/Audio-input-anotated.png)    
