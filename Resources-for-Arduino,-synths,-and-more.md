@@ -1,11 +1,12 @@
-### Arduino  
+## Arduino  
   
 [The Arduino Projects book](https://bastiaanvanhengel.files.wordpress.com/2016/06/arduino_projects_book.pdf) (Full PDF)  
 [Arduino cookbook](https://raaf.org/pdfs/Oreilly.Arduino.Cookbook.2nd.Edition.Dec.2011.pdf) (Full pdf)     
 Both of these are from the earlier days of Arduino but are still very relevant.   
     
-### Audio DIY and general electronics  
+## Audio DIY and general electronics  
 Forrest Mims [Engineer’s Notebook](https://www.alibris.com/Forrest-Mims-Engineers-Notebook-Forrest-Mims/book/29807186?matches=14) – Mims’s books are the doorway into DIY electronics for a lot of people since the 70s. He invented the [stepped tone generator](http://www.jameco.com/Jameco/PressRoom/punk.html), aka the atari punk console, one of the most popular noise kits    
+[Circuit Simulator](https://lushprojects.com/circuitjs/circuitjs.html?ctz=CQAgjCAMB0l5YCsA2ATIq0CcAWAHAOwEDMiexypeiqyIBGjkAUAIYjp3EUimq888IDJHDx44aMjAEsxHKQqRU8ypOmy0OLDqwMCyIWHEt2OfLxrDzl-kJFiTHaHjA5KWGsUjycCfsTQ3NyIkGioPlioePzG4swA7rYCXHg4KVCJvGkZ5kLcdCxJebyGICV+okXW6Xw15XCZAE7lFpX17aJx8MwtFY0VyOldJswA5q1C7ukVeFW9HCjJnOVgheU6cOOLdDhrO+XE-NUrR6IrqATHWacRHKi1dywtqA+8d26PVY49SZ-vXRsBUyfyBPH+dWe4CBVgeokhGywWyScOWS0hNzeZ3uMwsUNeuKEBI2620SJYE2JNCJb0QNhYADMOFdhGB+FS2VBJCJYKgbizEJy6elBdcksLWfwJZ1mABjA6XAKwlldACmAFohOqwNAwFhkARIILkLgzohEFk6orksDqiUKFMLN5hgt7ZBCQcRvEAEqTA7aOgrb5+YRcqrQC2+iHgzm28piDi8MMR5gAeWytR4xByxPmqDAEAldWQkHyVi6IDmjTAzAA9hwsCAhly-Fh7JhxHpkCh0Fz2Y3iCBZbWAHYAFyatYANnXeBAhKJW0Zw52DD2MBAa-XvJWW5A26GYKvu2gMLFmEA) by Paul Falstad. I use this fantastic web tool to simulate simple analog things all the time.  
   
 Craig Anderton has written a few classics and is active today.   
 [Electronic Projects for Musicians](https://msu.edu/~dougl126/Electronic%20Projects%20for%20Musicians.pdf) 40 years old but still has great info (full pdf)  
@@ -21,26 +22,26 @@ Hackaday’s [“Logic Noise”](https://hackaday.com/tag/logic-noise/) series.
 [Little-scale](http://little-scale.blogspot.com/)   
 [The Lunetta ebook](https://docs.google.com/document/d/1V9qerry_PsXTZqt_UDx7C-wcuMe_6_gyy6M_MyAgQoA/edit) – Lunetta is a collection of CMOS circuits that work together / a kind of DIY synth manifesto.    
 [This “Circuit snippets” page](http://www.jiggawoo.eclipse.co.uk/guitarhq/Circuitsnippets/snippets.html) launched so many boutique pedals makers  
+[DC couple interface info](https://noisegate.com.au/dc-coupled-audio-interfaces-the-essential-component-to-enable-your-computer-to-send-receive-control-voltages/)  
   
 All of the code and schematics for my devices are here in my github of course
   
   
-### General synthesis
-
+## General synthesis
+   
 Ableton has a great interactive site called [learning synths](https://learningsynths.ableton.com/)  
 I think a great way to really learn synthesis to play with modulars. [Automatonism](https://www.automatonism.com/) is free and has some good guides. [VCV rack](https://vcvrack.com/) has thousands of user submitted modules based on real world eurorack  
   
-### Oscilloscopes
+## Oscilloscopes
 [Cheap oscilloscope](https://www.seeedstudio.com/DSO-Nano-v3.html)   
-[Oscilloscope Music - (Drawing with Sound)](https://youtu.be/4gibcRfp4zA)   
 The real scope people like is this [1054Z](https://www.alliedelec.com/product/rigol-technologies/ds1054z/70406816/?gclid=EAIaIQobChMIzra0vYjf5wIVTf_jBx1F_wUVEAQYASABEgLq8fD_BwE&gclsrc=aw.ds)   
-[DC couple interface info](https://noisegate.com.au/dc-coupled-audio-interfaces-the-essential-component-to-enable-your-computer-to-send-receive-control-voltages/)   
 [Windows visual analyzer](http://www.sillanumsoft.org/download.htm)   
+    
   
-  
-### Video synthesis
+
+## Video synthesis
    
-Hardware  
+### Hardware  
 The [Vidiot](https://lzxindustries.net/products/vidiot) a wonderful semi-modular video synth. Not currently in production but should be coming back in 2019. LXV is their premier video synth company but their other gear is pretty advanced and a small setup is very expensive.  
 [3TrinsRGB+1c](http://gieskes.nl/instruments/?file=3TrinsRGB1) another great video synthesizer that has audio/cv inputs.  Currently available built or as a very time consuming kit. Gieses makes some of the most incredible and absurd AV devices out there.   
 [Glitchart.com](https://glitchart.com/) makes some interesting circuit bender styles video distortion devices.  
