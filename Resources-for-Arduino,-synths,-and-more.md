@@ -11,8 +11,10 @@ Forrest Mims [Engineer’s Notebook](https://www.alibris.com/Forrest-Mims-Engine
 Craig Anderton has written a few classics and is active today.   
 [Electronic Projects for Musicians](https://msu.edu/~dougl126/Electronic%20Projects%20for%20Musicians.pdf) 40 years old but still has great info (full pdf)  
 [DIY projects for guitarists](https://www.abebooks.com/9780879303594/Guitar-Player-Presents-Do-It-Yourself-Projects-087930359X/plp)   
+  
 [Hackaday’s “Books you should read: Basic electronics”](http://hackaday.com/2016/08/19/books-you-should-read-basic-electronics/)  
 Hackaday’s [“Logic Noise”](https://hackaday.com/tag/logic-noise/) series.  
+  
 [MFOS](http://www.musicfromouterspace.com/index.php?MAINTAB=SYNTHDIY&VPW=1581&VPH=951)  
 [Beavis Audio](http://www.beavisaudio.com/Projects/CMOS_Synthesizers/)  
 [Nicolas Collins](http://www.nicolascollins.com/handmade.htm) Handmade Electronic Music  
