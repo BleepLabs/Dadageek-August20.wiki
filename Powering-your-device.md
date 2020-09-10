@@ -1,4 +1,4 @@
-###Power  
+### Power 
 USB power is the default option for the Teensy and is the safest method but it’s not to hard to use other batteries. A simple USB wall charger works but it might introduce noise into your audio output.  
 A portable USB power source works well but they have a tendency to turn off if the device being “charged” is not using enough current.   
   
