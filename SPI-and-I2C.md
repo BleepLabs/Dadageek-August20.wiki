@@ -17,7 +17,7 @@ When setting up the audio adapter I2C is used to tell it what volume to be, what
 Unlike SPI, I2C uses addresses. Each device has a unique address that is usually selectable. For example [this accelerometer](https://www.adafruit.com/product/2019) has a pin that changes the address when grounded. You can attach it to the same pins 18 and 19 of the Teensy and the decies will know when to listen. Again you'll probably find a library to do the actual communication with the chip.   
 
 ### Serial / UART  
-SPI, I2C, USB and pretty much every other modern communication technique is serial. It just means one byte after another as opposed to parallel.  
+SPI, I2C, USB and pretty much every other modern communication technique is serial. It just means one byte after another as opposed to [parallel](https://learn.sparkfun.com/tutorials/serial-communication/all).  
 "Serial" in terms of the teensy or other micro controllers can more accurately be called UART. It is the most basic way of sending and receiving information. This is waht MIDI and the serial monitor use. You probably won't come across it that much but it can be useful when you want to [communicate between two Arduino devices](https://arduinojson.org/v6/how-to/do-serial-communication-between-two-boards/).  
   
 ### I2S
