@@ -22,12 +22,12 @@ Once uploaded it will blink the same as before.
   
 ![Teensyduino window](https://github.com/BleepLabs/Dadageek-August20/blob/master/images/teensyduino%20window.jpg?raw=true)   
 The Teensyduino window   
-
-7. Scroll down in the "Blink" code until you see this at t he bottom
-`  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)`
-  `delay(1000);               // wait for a second`
-  `digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW`
-  `delay(1000);  `   
-Delay(1000) means wait 1000 milliseconds, 1 seconds. Change these number sot whatever you want and upload again to see how the LED blinks differently. 
-
+  
+7. Scroll down in the "Blink" code until you see this at t he bottom  
+`  digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)`  
+  `delay(1000);               // wait for a second`  
+  `digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW`  
+  `delay(1000);  `     
+Delay(1000) means wait 1000 milliseconds, 1 seconds. Change these numbers to whatever you want and upload again to see how the LED blinks differently.   
+  
 Now you’re ready to learn how to use all this to make your own weird music/noise/art/??? Device!  
