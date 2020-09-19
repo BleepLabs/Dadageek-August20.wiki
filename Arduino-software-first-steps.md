@@ -6,7 +6,6 @@
 Don’t use the win 10 app store version, just download the installer.  
 For OSX use the "installer" if you can. If you get the "software" that's fine but we have had a few issues with it.
 1. Install the Arduino IDE first, then Teensyduino.
-1. Download this zip file of all the code we'll be using in the first class and unzip it somewhere convenient. 
 1. Open up Arduino. Go to Files > examples > 01.basics > Blink
 1. Plug your teensy up to your computer with the USB cable. The device has a tiny led in the top right corner that will make a tiny blink every second. Your computer might also install some things which is fine. 
 1. In Arduino go to the tools menu. Under Board select “Teensy 3.2 / 3.1” 
