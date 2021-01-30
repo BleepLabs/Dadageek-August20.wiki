@@ -7,7 +7,7 @@ To download the code for the day click the green code button on the right. It wi
 
 ### Making Synths with Arduino
 Mondays 6-9 pm CST starting Feb 1st 2021
-Instructed by John-Michael Reed drbleep@bleeplabs.com 5126590042
+Instructed by John-Michael Reed drbleep@bleeplabs.com
 
 All class info, code & instructions will be posted in this github repository. 
 Zoom recordings will be sent to you via email as this page is public
